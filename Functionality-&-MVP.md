@@ -20,11 +20,13 @@ DevHub is a self-promotion and social networking platform for developers. It ena
 * Sorted by popular/recent
 * Options to filter by language/project type
 
+### 6) User Messaging
+* Modal based messaging between users
+
+
 ## Bonus Features
-### 1) Paywalled code repos
+### 1) Job board section
 
-### 2) “Developer Search” for hiring managers - criteria based developer searching
+### 2) Paywalled code repos
 
-### 3) Job board section
-
-
+### 3) “Developer Search” for hiring managers - criteria based developer searching
