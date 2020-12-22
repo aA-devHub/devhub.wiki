@@ -7,10 +7,18 @@ DevHub is a self-promotion and social networking platform for developers. It ena
 * Users can sign in using a demo login
 
 ### 3) User Profile Page
+* Brief developer information
+* Customizable portfolio section
+* About the developer section with resume style details
 
 ### 4) Project Show Page
+* Screenshots & project documentation
+* Code screenshots/highlights
+* iFrame to hosted project?
 
 ### 5) Project Browse / Search (Homepage)
+* Sorted by popular/recent
+* Options to filter by language/project type
 
 ## Bonus Features
 ### 1) Paywalled code repos
