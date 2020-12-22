@@ -1,5 +1,3 @@
-# Functionality & MVP
-
 DevHub is a self-promotion and social networking platform for developers. It enables the showcasing of development projects and the discovery of talented developers and their projects.
 
 ### 1) Hosting on Heroku
@@ -14,7 +12,7 @@ DevHub is a self-promotion and social networking platform for developers. It ena
 
 ### 5) Project Browse / Search (Homepage)
 
-# Bonus Features
+## Bonus Features
 ### 1) Paywalled code repos
 
 ### 2) “Developer Search” for hiring managers - criteria based developer searching
