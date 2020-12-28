@@ -1,6 +1,6 @@
 Welcome to DevHub! 
 
-> [DevHub Live](https://google.com/)
+> [DevHub Live](https://getdevhub.herokuapp.com/)
 
 ### DevHub Design Documents
 
